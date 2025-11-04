@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PERNIQUE|PRODUCTS</title>
+    <link rel="stylesheet" href="ProductStyle.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="js/Main.js"></script>
+</head>
+<body>
+    <a href="Main.html#productType1">
+        <img src="images/back.png" alt="back" class="backButton">
+    </a>
+    <section class="flex-container">
+        <div class="flex-child">
+            <div id="productCarousel" class="carousel slide" data-ride="carousel">
+                <!-- Wrapper for slides -->
+                <div class="carousel-inner">
+                    <!-- Product images will be dynamically loaded here -->
+                </div>
+                <!-- Left and right controls -->
+                <a class="left carousel-control" href="#productCarousel" data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left"></span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="right carousel-control" href="#productCarousel" data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right"></span>
+                    <span class="sr-only">Next</span>
+                </a>
+            </div>
+        </div>
+        <div class="flex-child details">
+            <h4 id="productName">Product Name</h4>
+            <h1 id="productPrice">Product Price</h1>
+            <p>Colours available:</p>
+            <div class="colour-container">
+                <!-- Product colors will be dynamically loaded here -->
+            </div>
+            <a href="Main.html#contact">
+                <p>Contact Us</p>
+            </a>
+        </div>
+    </section>
+    <script>
+        document.addEventListener("DOMContentLoaded", initializeProduct);
+    </script>
+</body>
+</html>

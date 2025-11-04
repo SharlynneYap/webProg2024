@@ -1,0 +1,273 @@
+
+/*Animations*/
+@keyframes fadesIn {
+    0% { opacity: 0} 
+    100% { opacity: 1} 
+  }
+  
+@keyframes slideToLeft {
+    0% { opacity: 0; transform: translateX(100%); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+
+body{
+    font-family: 'Times New Roman', Times, serif !important;
+}
+nav{
+    position:fixed;
+    width:100%;
+    z-index: 1000;
+}
+
+form{
+    background-color: rgba(95, 158, 160, 0.33);
+    padding:5%;
+    animation: slideToLeft 1s ease-out;
+}
+
+p{
+    font-size: 1.5vw;
+}
+
+/*For carousels in product page*/
+.carousel-inner a{
+    text-decoration: none;
+    color:black;
+    transition:1s;
+}
+.carousel-inner a:hover{
+    text-decoration: none;
+    color:black;
+    background-color: rgba(95, 158, 160, 0.33);
+    transition:1s;
+}
+
+.carousel-inner .item img {
+    width: 100%;
+    height: auto;
+  }
+
+/*Navbar*/
+.navbar ul{
+    padding:0;
+    margin:0;
+    background-color: cadetblue;
+    list-style: none;
+    display:flex;
+  }
+
+.navbar a{
+    font-size: 1.3vw;
+    text-decoration:none;
+    padding:min(15px);
+    padding-right:min(40px);
+    color:beige;
+    display: block;
+}
+
+.navbar a:hover{
+    text-decoration:none;
+    color:rgba(0, 0, 0, 0.33);
+    transition: 0.5s;
+    
+}
+
+.dropbtn {
+    text-decoration: none;
+    padding: min(15px);
+    color: beige;
+    display: block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: beige;
+    min-width: 160px;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    color:beige;
+    background-color: cadetblue;
+    transition: 0.5s;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/*Footer*/
+.footer ul{
+    padding:0;
+    margin:0;
+    background-color: cadetblue;
+    list-style: none;
+  }
+
+.footer a{
+    text-decoration:none;
+    padding:min(15px);
+    color:beige;
+    display:block;
+}
+
+.footer a:hover{
+    text-decoration:none;
+    color:rgba(0, 0, 0, 0.33);
+    transition: 0.5s;
+    
+}
+
+.footer p{
+    color:rgba(245, 245, 220, 0.5);
+    margin-bottom: 40%;
+}
+
+.footer{
+    background-color: cadetblue;
+}
+
+.logoFooter{
+    width:50%;
+    margin-bottom:30%;
+}
+
+
+/*Flex*/
+.flex-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    /*border: 1px solid;*/
+    justify-content: space-between;
+  }
+  
+.flex-child {
+    width: 100%;
+    padding:5%;
+    margin-bottom: 20px; 
+}
+
+.block-element {
+    display: block;
+    border: 1px solid black;
+  }
+
+/*For the block on top of the carousel in the home page*/
+.welcome {
+    position: absolute; 
+    margin-top: 27%;
+    margin-left: 50%; 
+    transform: translate(-50%, -50%); 
+    z-index: 1; 
+    background-color: rgba(255, 255, 255, 0.811);
+    padding: 20px;
+    font-size: 4vw;
+    border-radius: 5%;
+    animation: fadesIn 2s ease-out;
+}
+
+.welcome img{
+    margin-left: 25%;
+    margin-bottom:2%;
+}
+
+.welcome p{
+    text-align: center;
+}
+
+.welcome a {
+    margin-left: 37%;
+    display: inline-block;
+    padding: 1% 5% 0% 5%; 
+    background-color: cadetblue;
+    color: beige;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 1s; 
+}
+
+.welcome a:hover {
+    text-decoration: none;
+    color:beige;
+    background-color: darkcyan; 
+    transition: 0.5s;
+}
+
+/*Colour circles (used in "available colours: ")*/
+.colour-container {
+    display: flex;
+    flex-wrap: wrap; 
+  }
+.colour {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    margin-right: 10px; 
+    margin-bottom:10px;
+  }
+
+/*Form*/
+form textarea,form input[type="email"]{
+    width:100%;
+}
+
+form input[type="text"]{
+    width:50%;
+}
+
+form input[type="submit"] {
+    width: 20%;
+    background-color: cadetblue;
+    color: beige;
+    padding: 1% 2%;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 1.5vw;
+}
+
+form input[type="submit"]:hover {
+    transition:1s;
+    background-color: darkcyan;
+}
+
+/*Others*/
+.buttonImg {
+    width: 100%; 
+    height: auto;
+}
+
+.page{
+    padding:5%;
+}
+.homePage{
+    margin-top: -7%;
+}
+
+.contactPage{
+    background-image: url('images/bg1.png'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+}
+
+.logoHome{
+    width:50%;
+}
+
+.productType{
+    margin-bottom:5%;
+}
+
+
